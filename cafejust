@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Just Cafe Bar - By Day</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background-color:#000;
+    color:#fff;
+    padding:40px 20px;
+}
+
+.menu-container{
+    max-width:900px;
+    margin:0 auto;
+    background-color:#000;
+    position:relative;
+    padding:80px 100px;
+}
+
+.top-section{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    margin-bottom:40px;
+    align-items:center;
+}
+
+.top-image img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.top-title{
+    padding-left:40px;
+}
+
+.top-title h1{
+    font-family:'Libre Baskerville',serif;
+    font-size:72px;
+    font-weight:700;
+    line-height:1.1;
+    margin-bottom:20px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+.top-title p{
+    font-size:24px;
+    color:#ccc;
+}
+
+.menu-title-box{
+    background:#d4c5a9;
+    padding:20px 60px;
+    text-align:center;
+    margin:40px auto;
+    display:inline-block;
+    position:relative;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.menu-title-box h2{
+    font-family:'Libre Baskerville',serif;
+    font-size:48px;
+    color:#000;
+    letter-spacing:4px;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:40px;
+    margin:60px 0;
+}
+
+.menu-section h3{
+    font-family:'Libre Baskerville',serif;
+    font-size:28px;
+    margin-bottom:25px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+.menu-item{
+    margin-bottom:18px;
+    font-size:17px;
+    color:#ccc;
+}
+
+.menu-item-price{
+    color:#c8a2d0;
+}
+
+.bottom-section{
+    position:relative;
+    margin-top:150px;
+    display:flex;
+    justify-content:flex-end;
+    align-items:flex-end;
+}
+
+.bottom-image{
+    width:45%;
+    position:relative;
+    z-index:10;
+}
+
+.bottom-image img{
+    width:100%;
+}
+</style>
+</head>
+
+<body>
+
+<div class="menu-container">
+
+<svg class="decorative-wave-top" viewBox="0 0 200 200">
+<path d="M0,100 Q50,50 100,100 T200,100 L200,0 L0,0 Z" fill="#d4c5a9" opacity="0.5"/>
+</svg>
+
+<div class="top-section">
+<div class="top-image">
+<img src="coffee1.jpg">
+</div>
+
+<div class="top-title">
+<h1>JUST<br>CAFE BAR</h1>
+<p>by day</p>
+</div>
+</div>
+
+<div class="menu-title-box">
+<h2>MENU</h2>
+</div>
+
+<div class="menu-grid">
+
+<div class="menu-section">
+<h3>HOT DRINKS</h3>
+<div class="menu-item">Espresso — 3.00€</div>
+<div class="menu-item">Double Espresso — 3.30€</div>
+</div>
+
+<div class="menu-section">
+<h3>COLD DRINKS</h3>
+<div class="menu-item">Freddo Espresso — 3.30€</div>
+</div>
+
+<div class="menu-section">
+<h3>SWEETS</h3>
+<div class="menu-item">Muffin σοκολάτα — 3.50€</div>
+</div>
+
+<div class="menu-section">
+<h3>SANDWICH</h3>
+<div class="menu-item">Toast — 3.50€</div>
+</div>
+
+</div>
+
+<div class="bottom-section">
+<div class="bottom-image">
+<img src="coffee2.png">
+</div>
+</div>
+
+</div>
+</body>
+</html>
